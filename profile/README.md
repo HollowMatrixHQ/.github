@@ -10,6 +10,14 @@ We’re building three Windows tools for the files you work with every day.
 
 **HollowDisk™** · Explore a drive as a 3D city. Find the folders taking up space, then switch to a sortable table or compare duplicate files.
 
+## The story behind HollowDisk™
+
+**Conceived in 1992. Brought to life in 2026.**
+
+In 1992, the year he graduated, Kristian Gabriel imagined flying through his hard drive as if it were a city. Files would be buildings. The biggest ones would shape the skyline. Three years later, the film *Hackers* brought a similar vision of cyberspace to the screen.
+
+In 2026, Kristian finally flew through his own files. In HollowDisk™’s City mode, you can spot a tower from across the city, fly over to it, and see exactly what’s taking up space on your drive.
+
 ## Development notes · December 2026
 
 - **HollowVis™** now shows a histogram and an RGB parade side by side, so you can compare exposure and individual color channels on the same frame.
