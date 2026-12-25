@@ -6,9 +6,25 @@ We’re building three Windows tools for the files you work with every day.
 
 **HollowVis™** · Step through footage frame by frame. Check color and exposure on video scopes alongside codec, timecode and other metadata.
 
-**HollowKrypt™** · Encrypt files with a passphrase or a recipient’s public key. Verify a package and reopen it to check that you can recover your files.
+**HollowKrypt™** · Bundle files in a .hkrypt package or encrypt a file or message with built-in OpenPGP. Verify a signed package before unlocking it.
 
 **HollowDisk™** · Explore a drive as a 3D city. Find the folders taking up space, then switch to a sortable table or compare duplicate files.
+
+## HollowKrypt™ · Two encryption workflows. One unified experience.
+
+**HollowKrypt™ Packages** keep files and folders together in a single `.hkrypt` file. The package is a TAR archive encrypted with [age](https://age-encryption.org/v1). Choose a passphrase or use the recipients’ public keys.
+
+**Built-in [OpenPGP](https://www.rfc-editor.org/rfc/rfc9580.html)** lets you exchange encrypted files and messages with other OpenPGP users. You can also sign a finished `.hkrypt` package. No separate GnuPG installation is required.
+
+### A screenplay review, from writer to reader
+
+1. **Prepare the copy.** The writer uses **Copy ID** to mark a sample PDF for one reader, then bundles it with the director’s notes in `Review.hkrypt`.
+2. **Sign the package.** The writer signs the encrypted file with OpenPGP and sends `Review.hkrypt` and `Review.hkrypt.sig` together.
+3. **Check before opening.** The reader confirms the signing key’s fingerprint with the writer through a separate trusted channel. With **Require signature** enabled, HollowKrypt™ checks the signature against that key before unlocking the package. The reader can then preview the PDF in **Private Reader**.
+
+**Where NIST fits.** In hybrid recipient mode, `.hkrypt` packages use ML-KEM-768 and X25519 to protect the file key. [NIST FIPS 203](https://csrc.nist.gov/pubs/fips/203/final) defines ML-KEM. Passphrase mode does not use it.
+
+> **Windows alpha · Sample files only.** Independent security review is pending. HollowKrypt™ has no NIST certification, endorsement or FIPS 140-3 validation.
 
 ## The story behind HollowDisk™
 
